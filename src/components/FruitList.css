@@ -1,0 +1,16 @@
+/* src/FruitList.css */
+.fruit-container {
+  text-align: center;
+  margin-top: 50px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.fruit-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.fruit-item {
+  margin: 10px 0;
+  font-size: 1.2rem;
+}
